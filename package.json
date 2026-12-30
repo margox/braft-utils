@@ -5,7 +5,7 @@
   "main": "dist/index.js",
   "scripts": {
     "build": "rm -rf dist/ && BABEL_ENV=production ./node_modules/.bin/babel src --copy-files --extensions .es6,.es,.js,.jsx --out-dir dist",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test-entitydata.js"
   },
   "repository": {
     "type": "git",
